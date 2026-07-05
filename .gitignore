@@ -1,0 +1,37 @@
+# IDE/editor metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+*.bak
+*.orig
+
+# Local environment and secrets
+.env
+.env.*
+
+# Go build/test artifacts
+bin/
+*.exe
+*.test
+coverage.out
+coverprofile.txt
+*.out
+*.prof
+*.pprof
+
+# Logs and local temp/cache folders
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Generated Swagger docs
+/docs/docs.go
+/docs/swagger.json
+/docs/swagger.yaml

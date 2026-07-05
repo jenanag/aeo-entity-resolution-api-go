@@ -1,0 +1,14 @@
+services:
+  aeo-entity-resolution-api-go:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      LOG_LEVEL: info
+      APP_ENV: dev
+      READ_TIMEOUT: 10s
+      WRITE_TIMEOUT: 35s
+      PROVIDER_CALL_TIMEOUT: 30s
+      MAX_REQUEST_BODY_BYTES: "32768"
+
